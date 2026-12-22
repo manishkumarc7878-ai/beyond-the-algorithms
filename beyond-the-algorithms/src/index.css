@@ -1,0 +1,14 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-ink text-white font-sans antialiased;overflow-x:clip}
+:focus-visible{outline:2px solid #A855F7;outline-offset:3px}
+@layer components{
+.wrap{@apply mx-auto max-w-6xl px-5 sm:px-8}
+.section{@apply py-24 md:py-36 scroll-mt-10}
+.h2{@apply font-display font-semibold text-4xl md:text-6xl leading-[1.05]}
+.glass{@apply border border-white/10 bg-white/[.04] backdrop-blur-xl shadow-2xl shadow-black/40}
+.btn{@apply inline-flex items-center justify-center rounded-full px-7 py-3.5 font-bold transition-colors hover:-translate-y-0.5}
+.primary{@apply btn bg-electric hover:bg-violet}
+.ghost{@apply btn border border-white/25 hover:border-violet}
+}
+.orb{background:radial-gradient(circle at 35% 30%,#d8b4fe,#7C3AED 35%,#10051F 70%);box-shadow:0 0 90px #7c3aed66}
+.glow{text-shadow:0 0 30px #a855f7aa,0 0 80px #3b82f666}
